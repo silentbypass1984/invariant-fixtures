@@ -71,6 +71,17 @@ locally for a deeper search:
 FOUNDRY_FUZZ_RUNS=10000 FOUNDRY_INVARIANT_RUNS=1000 forge test
 ```
 
+## Against production code
+
+One suite runs against the real codebase instead of a mock, so it lives
+where that code is:
+
+- **Morpho Blue** — a stateful invariant suite for a single market, on the
+  [`test/invariant-suite`](https://github.com/silentbypass1984/morpho-blue/tree/test/invariant-suite)
+  branch of a fork. 8/8 passing. Upstream accepts PRs and issues from
+  collaborators only, so it was not submitted; it is kept as a standalone
+  reproduction fixture.
+
 ## Run
 
 ```sh
