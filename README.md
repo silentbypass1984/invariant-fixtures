@@ -62,8 +62,13 @@ header says so.
 | `Erc721` | Approvals cleared before callbacks, enumerable swap-pop | 20 |
 | `Erc1155` | Batch transfers, empty-batch approval, nested effects | 10 |
 | `EntryPoint` | ERC-4337 validation/execution phases, postOp reverts | 33 |
+| `SessionKey` | Session-key policy: parameter-level caps, periodic rate bound, validate/execute recheck | 31 |
+| `Paymaster` | ERC-4337 paymaster caps, postOp recording leak, v0.6/v0.7 fee model variants | 22 |
+| `ModularAccount` | ERC-7579 modules: executor equivalence, hook-removal conjunction, uninstall modes | 25 |
+| `Eip7702` | EIP-7702 delegation: authorization revival, initialization window, wildcard replay | 29 |
+| `Bundler` | ERC-4337 bundler reputation: slack after division, decay, seen/included intersection | 24 |
 
-511 tests total. Default profile: fuzz 512 runs, invariants 128 runs x 64
+642 tests total. Default profile: fuzz 512 runs, invariants 128 runs x 64
 depth — sized so the whole suite runs in CI in a few minutes. Raise them
 locally for a deeper search:
 
